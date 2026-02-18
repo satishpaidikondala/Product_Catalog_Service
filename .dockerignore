@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+.env.example
+*.md
+target/
+*.class
+*.jar
+*.log
+*.iml
+.idea/
+.vscode/
+.DS_Store
+postgres_data/
+screenshots/
